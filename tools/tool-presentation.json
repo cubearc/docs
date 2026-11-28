@@ -3368,6 +3368,136 @@
       "display_name": "Decode cropped visual codes",
       "summary": "Read Data Matrix, Aztec or PDF417 from selected grayscale crops.",
       "aliases": []
+    },
+    "audio.signal.bell202": {
+      "display_name": "Demodulate Bell 202",
+      "summary": "Measure and frame caller-aligned Bell 202 1200 baud tones with optional 8N1 bytes.",
+      "aliases": []
+    },
+    "audio.signal.chroma": {
+      "display_name": "STFT chromagram",
+      "summary": "Sum one-sided STFT power into twelve equal-temperament pitch classes and optionally normalize each frame.",
+      "aliases": []
+    },
+    "audio.signal.dct": {
+      "display_name": "Orthonormal discrete cosine transform",
+      "summary": "Compute an orthonormal DCT-II or DCT-III over a real vector or rectangular matrix.",
+      "aliases": []
+    },
+    "audio.signal.dft": {
+      "display_name": "Direct discrete Fourier transform",
+      "summary": "Compute the explicit complex direct Fourier sum on at most 256 values.",
+      "aliases": []
+    },
+    "audio.signal.features": {
+      "display_name": "Measure audio signal features",
+      "summary": "Measure framed RMS, zero crossings, spectral centroid and positive normalized spectral flux.",
+      "aliases": []
+    },
+    "audio.signal.fft": {
+      "display_name": "Complex FFT and inverse FFT",
+      "summary": "Compute bounded complex FFT and inverse FFT with explicit normalization and an optional frequency axis.",
+      "aliases": []
+    },
+    "audio.signal.goertzel": {
+      "display_name": "Goertzel frequency measurements",
+      "summary": "Measure ordered caller-selected frequencies using a phase-corrected generalized Goertzel recurrence.",
+      "aliases": []
+    },
+    "audio.signal.haar": {
+      "display_name": "Haar wavelet transform",
+      "summary": "Transform an explicit power-of-two signal into packed orthonormal Haar bands or reconstruct it.",
+      "aliases": []
+    },
+    "audio.signal.hilbert": {
+      "display_name": "Hilbert analytic signal",
+      "summary": "Compute the analytic signal and optional envelope using a periodic finite-record Hilbert FFT mask.",
+      "aliases": []
+    },
+    "audio.signal.mel": {
+      "display_name": "Mel spectrogram",
+      "summary": "Measure linear power in bounded HTK Mel bands over a periodic Hann STFT.",
+      "aliases": []
+    },
+    "audio.signal.mfcc": {
+      "display_name": "Mel-frequency cepstral coefficients",
+      "summary": "Return orthonormal cepstral coefficients of floored natural log HTK Mel power.",
+      "aliases": []
+    },
+    "audio.signal.mid_side": {
+      "display_name": "Convert stereo mid and side",
+      "summary": "Convert ordered stereo channels to and from normalized mid-side, with optional explicit PCM export.",
+      "aliases": []
+    },
+    "audio.signal.peaks": {
+      "display_name": "Find local signal peaks",
+      "summary": "Select bounded local peaks with stable plateau, prominence and distance rules.",
+      "aliases": []
+    },
+    "audio.signal.phase_invert": {
+      "display_name": "Invert channel phase",
+      "summary": "Invert normalized selected channels and optionally export explicitly quantized PCM.",
+      "aliases": []
+    },
+    "audio.signal.resample": {
+      "display_name": "Resample audio",
+      "summary": "Resample planar audio with a fixed bandlimited Blackman sinc and an exact rational frame count.",
+      "aliases": []
+    },
+    "audio.signal.rtty": {
+      "display_name": "Decode an RTTY signal",
+      "summary": "Frame explicit 500/11 baud RTTY and optionally decode complete units in ITU-T S.1 ITA2.",
+      "aliases": []
+    },
+    "audio.signal.sstv": {
+      "display_name": "Decode a slow-scan TV image",
+      "summary": "Decode aligned Robot36, Martin M1 or Scottie S1 frames and line slices from PCM16LE with sync evidence.",
+      "aliases": []
+    },
+    "audio.signal.stft": {
+      "display_name": "Complex short-time Fourier transform",
+      "summary": "Compute complex short-time Fourier coefficients with explicit periodic window and tail handling.",
+      "aliases": []
+    },
+    "midi.guitar.fret": {
+      "display_name": "Map guitar frets to MIDI notes",
+      "summary": "Compute one fret's MIDI note from a caller-supplied ordered open-string tuning.",
+      "aliases": []
+    },
+    "midi.percussion.lookup": {
+      "display_name": "Look up General MIDI percussion",
+      "summary": "Look up a General MIDI Level 1 channel-10 percussion key.",
+      "aliases": []
+    },
+    "midi.pitch.histogram": {
+      "display_name": "Build a MIDI pitch-class histogram",
+      "summary": "Count exact MIDI pitch classes or sum explicitly supplied note durations.",
+      "aliases": []
+    },
+    "midi.pitch.map": {
+      "display_name": "Map MIDI notes and frequencies",
+      "summary": "Map a note, frequency or signed interval in explicit twelve-tone equal temperament.",
+      "aliases": []
+    },
+    "midi.smf.parse": {
+      "display_name": "Parse a Standard MIDI File",
+      "summary": "Validate a bounded Standard MIDI File and retain exact ordered event payloads, offsets and ticks.",
+      "aliases": []
+    },
+    "midi.time.convert": {
+      "display_name": "Convert MIDI ticks and time",
+      "summary": "Convert ordered MIDI ticks and exact rational microseconds with explicit tempo and rounding rules.",
+      "aliases": []
+    },
+    "midi.vlq.decode": {
+      "display_name": "Decode a MIDI variable-length quantity",
+      "summary": "Decode one shortest-form Standard MIDI File variable-length quantity.",
+      "aliases": []
+    },
+    "midi.vlq.encode": {
+      "display_name": "Encode a MIDI variable-length quantity",
+      "summary": "Encode an exact unsigned 28-bit integer using shortest-form MIDI VLQ bytes.",
+      "aliases": []
     }
   },
   "operations": {
@@ -8358,6 +8488,162 @@
       "tool_id": "image.barcode.decode",
       "display_name": "Decode cropped visual codes",
       "summary": "Read Data Matrix, Aztec or PDF417 from selected grayscale crops.",
+      "aliases": []
+    },
+    "audio.signal.bell202": {
+      "tool_id": "audio.signal.bell202",
+      "display_name": "Demodulate Bell 202",
+      "summary": "Measure and frame caller-aligned Bell 202 1200 baud tones with optional 8N1 bytes.",
+      "aliases": []
+    },
+    "audio.signal.chroma": {
+      "tool_id": "audio.signal.chroma",
+      "display_name": "STFT chromagram",
+      "summary": "Sum one-sided STFT power into twelve equal-temperament pitch classes and optionally normalize each frame.",
+      "aliases": []
+    },
+    "audio.signal.dct": {
+      "tool_id": "audio.signal.dct",
+      "display_name": "Orthonormal discrete cosine transform",
+      "summary": "Compute an orthonormal DCT-II or DCT-III over a real vector or rectangular matrix.",
+      "aliases": []
+    },
+    "audio.signal.dft": {
+      "tool_id": "audio.signal.dft",
+      "display_name": "Direct discrete Fourier transform",
+      "summary": "Compute the explicit complex direct Fourier sum on at most 256 values.",
+      "aliases": []
+    },
+    "audio.signal.features": {
+      "tool_id": "audio.signal.features",
+      "display_name": "Measure audio signal features",
+      "summary": "Measure framed RMS, zero crossings, spectral centroid and positive normalized spectral flux.",
+      "aliases": []
+    },
+    "audio.signal.fft": {
+      "tool_id": "audio.signal.fft",
+      "display_name": "Complex FFT and inverse FFT",
+      "summary": "Compute bounded complex FFT and inverse FFT with explicit normalization and an optional frequency axis.",
+      "aliases": []
+    },
+    "audio.signal.goertzel": {
+      "tool_id": "audio.signal.goertzel",
+      "display_name": "Goertzel frequency measurements",
+      "summary": "Measure ordered caller-selected frequencies using a phase-corrected generalized Goertzel recurrence.",
+      "aliases": []
+    },
+    "audio.signal.haar": {
+      "tool_id": "audio.signal.haar",
+      "display_name": "Haar wavelet transform",
+      "summary": "Transform an explicit power-of-two signal into packed orthonormal Haar bands or reconstruct it.",
+      "aliases": []
+    },
+    "audio.signal.hilbert": {
+      "tool_id": "audio.signal.hilbert",
+      "display_name": "Hilbert analytic signal",
+      "summary": "Compute the analytic signal and optional envelope using a periodic finite-record Hilbert FFT mask.",
+      "aliases": []
+    },
+    "audio.signal.mel": {
+      "tool_id": "audio.signal.mel",
+      "display_name": "Mel spectrogram",
+      "summary": "Measure linear power in bounded HTK Mel bands over a periodic Hann STFT.",
+      "aliases": []
+    },
+    "audio.signal.mfcc": {
+      "tool_id": "audio.signal.mfcc",
+      "display_name": "Mel-frequency cepstral coefficients",
+      "summary": "Return orthonormal cepstral coefficients of floored natural log HTK Mel power.",
+      "aliases": []
+    },
+    "audio.signal.mid_side": {
+      "tool_id": "audio.signal.mid_side",
+      "display_name": "Convert stereo mid and side",
+      "summary": "Convert ordered stereo channels to and from normalized mid-side, with optional explicit PCM export.",
+      "aliases": []
+    },
+    "audio.signal.peaks": {
+      "tool_id": "audio.signal.peaks",
+      "display_name": "Find local signal peaks",
+      "summary": "Select bounded local peaks with stable plateau, prominence and distance rules.",
+      "aliases": []
+    },
+    "audio.signal.phase_invert": {
+      "tool_id": "audio.signal.phase_invert",
+      "display_name": "Invert channel phase",
+      "summary": "Invert normalized selected channels and optionally export explicitly quantized PCM.",
+      "aliases": []
+    },
+    "audio.signal.resample": {
+      "tool_id": "audio.signal.resample",
+      "display_name": "Resample audio",
+      "summary": "Resample planar audio with a fixed bandlimited Blackman sinc and an exact rational frame count.",
+      "aliases": []
+    },
+    "audio.signal.rtty": {
+      "tool_id": "audio.signal.rtty",
+      "display_name": "Decode an RTTY signal",
+      "summary": "Frame explicit 500/11 baud RTTY and optionally decode complete units in ITU-T S.1 ITA2.",
+      "aliases": []
+    },
+    "audio.signal.sstv": {
+      "tool_id": "audio.signal.sstv",
+      "display_name": "Decode a slow-scan TV image",
+      "summary": "Decode aligned Robot36, Martin M1 or Scottie S1 frames and line slices from PCM16LE with sync evidence.",
+      "aliases": []
+    },
+    "audio.signal.stft": {
+      "tool_id": "audio.signal.stft",
+      "display_name": "Complex short-time Fourier transform",
+      "summary": "Compute complex short-time Fourier coefficients with explicit periodic window and tail handling.",
+      "aliases": []
+    },
+    "midi.guitar.fret": {
+      "tool_id": "midi.guitar.fret",
+      "display_name": "Map guitar frets to MIDI notes",
+      "summary": "Compute one fret's MIDI note from a caller-supplied ordered open-string tuning.",
+      "aliases": []
+    },
+    "midi.percussion.lookup": {
+      "tool_id": "midi.percussion.lookup",
+      "display_name": "Look up General MIDI percussion",
+      "summary": "Look up a General MIDI Level 1 channel-10 percussion key.",
+      "aliases": []
+    },
+    "midi.pitch.histogram": {
+      "tool_id": "midi.pitch.histogram",
+      "display_name": "Build a MIDI pitch-class histogram",
+      "summary": "Count exact MIDI pitch classes or sum explicitly supplied note durations.",
+      "aliases": []
+    },
+    "midi.pitch.map": {
+      "tool_id": "midi.pitch.map",
+      "display_name": "Map MIDI notes and frequencies",
+      "summary": "Map a note, frequency or signed interval in explicit twelve-tone equal temperament.",
+      "aliases": []
+    },
+    "midi.smf.parse": {
+      "tool_id": "midi.smf.parse",
+      "display_name": "Parse a Standard MIDI File",
+      "summary": "Validate a bounded Standard MIDI File and retain exact ordered event payloads, offsets and ticks.",
+      "aliases": []
+    },
+    "midi.time.convert": {
+      "tool_id": "midi.time.convert",
+      "display_name": "Convert MIDI ticks and time",
+      "summary": "Convert ordered MIDI ticks and exact rational microseconds with explicit tempo and rounding rules.",
+      "aliases": []
+    },
+    "midi.vlq.decode": {
+      "tool_id": "midi.vlq.decode",
+      "display_name": "Decode a MIDI variable-length quantity",
+      "summary": "Decode one shortest-form Standard MIDI File variable-length quantity.",
+      "aliases": []
+    },
+    "midi.vlq.encode": {
+      "tool_id": "midi.vlq.encode",
+      "display_name": "Encode a MIDI variable-length quantity",
+      "summary": "Encode an exact unsigned 28-bit integer using shortest-form MIDI VLQ bytes.",
       "aliases": []
     }
   }
