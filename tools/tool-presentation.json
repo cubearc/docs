@@ -9024,136 +9024,163 @@
       "aliases": []
     },
     "encoding.mime_base64.encode": {
+      "tool_id": "encoding.mime_base64.encode",
       "display_name": "Encode MIME Base64",
       "summary": "Encode bytes as padded Base64 wrapped at 76 columns with CRLF.",
       "aliases": []
     },
     "encoding.mime_base64.decode": {
+      "tool_id": "encoding.mime_base64.decode",
       "display_name": "Decode MIME Base64",
       "summary": "Decode padded MIME Base64 and ignore ASCII transfer whitespace.",
       "aliases": []
     },
     "encoding.quoted_printable.encode": {
+      "tool_id": "encoding.quoted_printable.encode",
       "display_name": "Encode quoted-printable",
       "summary": "Encode text or binary bytes with MIME line wrapping and exact escapes.",
       "aliases": []
     },
     "encoding.quoted_printable.decode": {
+      "tool_id": "encoding.quoted_printable.decode",
       "display_name": "Decode quoted-printable",
       "summary": "Decode MIME byte escapes with an explicit text or binary profile.",
       "aliases": []
     },
     "binary.slip.encode": {
+      "tool_id": "binary.slip.encode",
       "display_name": "Encode a SLIP frame",
       "summary": "Apply SLIP byte escaping and select the leading and trailing END delimiters.",
       "aliases": []
     },
     "binary.slip.decode": {
+      "tool_id": "binary.slip.decode",
       "display_name": "Decode a SLIP frame",
       "summary": "Decode the first SLIP frame and report exactly how many bytes it consumed.",
       "aliases": []
     },
     "binary.cobs.encode": {
+      "tool_id": "binary.cobs.encode",
       "display_name": "Encode a COBS record",
       "summary": "Encode bytes using original COBS with an optional zero delimiter.",
       "aliases": []
     },
     "binary.cobs.decode": {
+      "tool_id": "binary.cobs.decode",
       "display_name": "Decode a COBS record",
       "summary": "Restore one complete byte record from its COBS code blocks.",
       "aliases": []
     },
     "binary.ppp.encode": {
+      "tool_id": "binary.ppp.encode",
       "display_name": "Encode a PPP frame",
       "summary": "Create an RFC 1662 octet- or bit-stuffed frame with FCS-16.",
       "aliases": []
     },
     "binary.ppp.decode": {
+      "tool_id": "binary.ppp.decode",
       "display_name": "Decode PPP frames",
       "summary": "Verify RFC 1662 FCS-16 and report each complete frame's positions, headers and payload.",
       "aliases": []
     },
     "encoding.punycode.encode": {
+      "tool_id": "encoding.punycode.encode",
       "display_name": "Encode raw Punycode",
       "summary": "Encode one Unicode scalar string with RFC 3492 and an optional xn-- wrapper.",
       "aliases": []
     },
     "encoding.punycode.decode": {
+      "tool_id": "encoding.punycode.decode",
       "display_name": "Decode raw Punycode",
       "summary": "Decode one explicit Punycode payload to Unicode with its original scalar sequence.",
       "aliases": []
     },
     "web.uri.parse": {
+      "tool_id": "web.uri.parse",
       "display_name": "Parse a URI or URL",
       "summary": "Inspect components using explicit RFC 3986 or WHATWG syntax and an optional WHATWG base.",
       "aliases": []
     },
     "web.http_fields.parse": {
+      "tool_id": "web.http_fields.parse",
       "display_name": "Inspect HTTP field lines",
       "summary": "Inspect a complete HTTP/1.1 field section with duplicate fields and exact byte offsets.",
       "aliases": []
     },
     "text.timestamp.parse": {
+      "tool_id": "text.timestamp.parse",
       "display_name": "Parse RFC 3339 timestamps",
       "summary": "Read calendar timestamps with original offsets and exact nanoseconds.",
       "aliases": []
     },
     "text.timestamp.from_unix": {
+      "tool_id": "text.timestamp.from_unix",
       "display_name": "Convert Unix time to UTC",
       "summary": "Convert signed Unix counts with an explicit time unit and exact subsecond values.",
       "aliases": []
     },
     "text.timestamp.to_unix": {
+      "tool_id": "text.timestamp.to_unix",
       "display_name": "Convert timestamps to Unix time",
       "summary": "Convert known RFC 3339 instants to exact signed counts in the selected unit.",
       "aliases": []
     },
     "text.uuid.parse": {
+      "tool_id": "text.uuid.parse",
       "display_name": "Parse UUIDs",
       "summary": "Read UUID text as network-order bytes with version and variant evidence.",
       "aliases": []
     },
     "text.uuid.format": {
+      "tool_id": "text.uuid.format",
       "display_name": "Format UUIDs",
       "summary": "Format sixteen-byte UUIDs as lowercase hyphenated text.",
       "aliases": []
     },
     "text.ulid.parse": {
+      "tool_id": "text.ulid.parse",
       "display_name": "Parse ULIDs",
       "summary": "Read Crockford ULIDs and expose the timestamp and randomness bytes.",
       "aliases": []
     },
     "text.ulid.format": {
+      "tool_id": "text.ulid.format",
       "display_name": "Format ULIDs",
       "summary": "Format sixteen network-order bytes as canonical uppercase Crockford ULIDs.",
       "aliases": []
     },
     "encoding.gsm7.encode": {
+      "tool_id": "encoding.gsm7.encode",
       "display_name": "Encode GSM 7-bit text",
       "summary": "Convert text to unpacked GSM default and extension septets.",
       "aliases": []
     },
     "encoding.gsm7.decode": {
+      "tool_id": "encoding.gsm7.decode",
       "display_name": "Decode GSM 7-bit text",
       "summary": "Convert unpacked GSM septets to text while retaining mapped controls.",
       "aliases": []
     },
     "encoding.gsm7.pack": {
+      "tool_id": "encoding.gsm7.pack",
       "display_name": "Pack GSM septets",
       "summary": "Pack counted SMS septets with an explicit initial fill width.",
       "aliases": []
     },
     "encoding.gsm7.unpack": {
+      "tool_id": "encoding.gsm7.unpack",
       "display_name": "Unpack GSM septets",
       "summary": "Restore counted SMS septets and verify fill and padding bits.",
       "aliases": []
     },
     "binary.sms.decode": {
+      "tool_id": "binary.sms.decode",
       "display_name": "Decode an SMS PDU",
       "summary": "Inspect SMS-SUBMIT and SMS-DELIVER addresses, headers, timestamps and user data.",
       "aliases": []
     },
     "binary.sms.encode": {
+      "tool_id": "binary.sms.encode",
       "display_name": "Encode an SMS PDU",
       "summary": "Serialize typed SMS-SUBMIT or SMS-DELIVER messages and their explicit data coding.",
       "aliases": []
