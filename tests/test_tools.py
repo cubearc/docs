@@ -119,6 +119,27 @@ class ReferenceChecks(unittest.TestCase):
             )
             self.assertEqual(result, original)
 
+    def test_generated_reference_fragments_link_to_the_split_operation_page(self):
+        with tempfile.TemporaryDirectory() as directory:
+            repository = Path(directory)
+            source = repository / "docs/reference/topics/guide.md"
+            reference = repository / "docs/reference/operations.md"
+            index = "cube/reference/operations/index.md"
+            operation = "cube/reference/operations/number/number.base.convert.md"
+            result = portal.rewrite(
+                "[operation](../operations.md#numberbaseconvert) "
+                "[index](../operations.md) "
+                "[main](https://github.com/cubearc/cube/blob/main/docs/reference/operations.md#numberbaseconvert)",
+                source,
+                "cube/reference/topics/guide.md",
+                {reference.resolve(): index},
+                {"cube": repository},
+                {"cube": {"revision": "a" * 40}},
+                {(reference.resolve(), "numberbaseconvert"): (operation, "numberbaseconvert")},
+            )
+            split = "../operations/number/number.base.convert.md#numberbaseconvert"
+            self.assertEqual(result, f"[operation]({split}) [index](../operations/index.md) [main]({split})")
+
 
 class PublishingChecks(unittest.TestCase):
     def test_product_screenshot_is_published_with_its_local_image_link(self):

@@ -75,8 +75,15 @@ def relative_link(destination, current):
     return posixpath.relpath(destination, posixpath.dirname(current) or ".")
 
 
-def rewrite(text, source, destination, mapping, repositories, versions):
+def rewrite(text, source, destination, mapping, repositories, versions, sections=None):
     repositories = {name: path.resolve() for name, path in repositories.items()}
+    sections = sections or {}
+
+    def mapped_link(target, fragment):
+        page, anchor = sections.get((target, unquote(fragment)), (mapping[target], fragment))
+        resolved = relative_link(page, destination)
+        return f"{resolved}#{anchor}" if anchor else resolved
+
     lines = text.splitlines(keepends=True)
     for number, _ in prose(text):
         def replace(match):
@@ -87,17 +94,12 @@ def rewrite(text, source, destination, mapping, repositories, versions):
                 name, reference, source_path = github.groups()
                 target = (repositories[name] / unquote(source_path)).resolve()
                 if target in mapping and reference in {"main", versions[name]["revision"]}:
-                    resolved = relative_link(mapping[target], destination)
-                    if url.fragment:
-                        resolved += "#" + url.fragment
-                    return match[0].replace(match[1], resolved)
+                    return match[0].replace(match[1], mapped_link(target, url.fragment))
             if url.scheme or url.netloc or raw.startswith("/"):
                 return match[0]
             target = (source.parent / unquote(url.path)).resolve() if url.path else source
             if target in mapping:
-                resolved = relative_link(mapping[target], destination)
-                if url.fragment:
-                    resolved += "#" + url.fragment
+                resolved = mapped_link(target, url.fragment)
             else:
                 resolved = None
                 for name, repository in repositories.items():
@@ -138,8 +140,20 @@ def assemble(sources_root, locked=False):
         documents.append((path.resolve(), destination))
     catalog, operations = operation_pages(repositories["cube"])
     categories = {}
+    operation_paths = {}
     for operation in catalog["operations"]:
-        categories.setdefault(operation["category"], []).append(operation["operation"])
+        category, identifier = operation["category"], operation["operation"]
+        categories.setdefault(category, []).append(identifier)
+        operation_paths[identifier] = f"cube/reference/operations/{category}/{identifier}.md"
+    reference_source = (repositories["cube"] / "docs/reference/operations.md").resolve()
+    section_links = {}
+    counts = {}
+    for identifier in operations:
+        anchor = slug(identifier)
+        repeat = counts.get(anchor, 0)
+        counts[anchor] = repeat + 1
+        fragment = f"{anchor}-{repeat}" if repeat else anchor
+        section_links[reference_source, fragment] = operation_paths[identifier], anchor
     for name in pins:
         repository = repositories[name]
         assets = repository / "docs/assets"
@@ -179,9 +193,9 @@ def assemble(sources_root, locked=False):
                                "\n".join(f"- [{operation_title(i)}]({i}.md)" for i in ids) + "\n")
                     write(output / category_page, content)
                     for operation_id in ids:
-                        page = f"cube/reference/operations/{category}/{operation_id}.md"
+                        page = operation_paths[operation_id]
                         summary.append(f"      {indent}- [{operation_title(operation_id)}]({page})")
-                        content = rewrite(operations[operation_id], source, page, mapping, repositories, versions)
+                        content = rewrite(operations[operation_id], source, page, mapping, repositories, versions, section_links)
                         content = present_operation(operation_id, content)
                         content += f"\n[Canonical schemas](../../../../catalog.json) · [Source contract](https://github.com/cubearc/cube/blob/{versions['cube']['revision']}/contracts/v1/catalog.json)\n"
                         write(output / page, content)
@@ -193,7 +207,7 @@ def assemble(sources_root, locked=False):
         product_start = next(i for i, line in enumerate(summary) if line.endswith(f"]({name}/index.md)"))
         summary[product_start] = summary[product_start][2:]
     for source, destination in documents:
-        text = rewrite(source.read_text(), source, destination, mapping, repositories, versions)
+        text = rewrite(source.read_text(), source, destination, mapping, repositories, versions, section_links)
         name = next(name for name, repository in repositories.items() if source.is_relative_to(repository))
         version = versions[name]
         path = source.relative_to(repositories[name]).as_posix()
