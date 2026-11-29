@@ -3743,6 +3743,56 @@
       "display_name": "Encode an SMS PDU",
       "summary": "Serialize typed SMS-SUBMIT or SMS-DELIVER messages and their explicit data coding.",
       "aliases": []
+    },
+    "game.chess.fen.parse": {
+      "display_name": "Parse FEN",
+      "summary": "Read a standard chess position and report separate local validity evidence.",
+      "aliases": []
+    },
+    "game.chess.fen.format": {
+      "display_name": "Format FEN",
+      "summary": "Format an expanded position as canonical six-field FEN.",
+      "aliases": []
+    },
+    "game.chess.moves": {
+      "display_name": "List legal chess moves",
+      "summary": "Read the legal UCI moves and check, checkmate or stalemate flags for a supplied position.",
+      "aliases": []
+    },
+    "game.chess.apply": {
+      "display_name": "Apply chess moves",
+      "summary": "Apply supplied UCI moves and inspect the resulting position and replies.",
+      "aliases": []
+    },
+    "game.chess.pgn.parse": {
+      "display_name": "Parse PGN",
+      "summary": "Read game tags, comments and variations with byte offsets and optional legal replay.",
+      "aliases": []
+    },
+    "game.chess.pgn.format": {
+      "display_name": "Format PGN",
+      "summary": "Serialize the supported ordered game records, notation and variations.",
+      "aliases": []
+    },
+    "game.latin.validate": {
+      "display_name": "Validate a Latin square",
+      "summary": "Check visible grid values and find row and column conflicts.",
+      "aliases": []
+    },
+    "game.sudoku.validate": {
+      "display_name": "Validate Sudoku",
+      "summary": "Check rows, columns and an explicit or standard Sudoku partition.",
+      "aliases": []
+    },
+    "game.nonogram.line": {
+      "display_name": "Solve a nonogram line",
+      "summary": "Count exact line completions and identify forced cells from the supplied clues.",
+      "aliases": []
+    },
+    "game.cards.shuffle": {
+      "display_name": "Shuffle a deck",
+      "summary": "Apply a permutation, perfect Faro shuffle or bounded shuffle from explicit words.",
+      "aliases": []
     }
   },
   "operations": {
@@ -9183,6 +9233,66 @@
       "tool_id": "binary.sms.encode",
       "display_name": "Encode an SMS PDU",
       "summary": "Serialize typed SMS-SUBMIT or SMS-DELIVER messages and their explicit data coding.",
+      "aliases": []
+    },
+    "game.chess.fen.parse": {
+      "tool_id": "game.chess.fen.parse",
+      "display_name": "Parse FEN",
+      "summary": "Read a standard chess position and report separate local validity evidence.",
+      "aliases": []
+    },
+    "game.chess.fen.format": {
+      "tool_id": "game.chess.fen.format",
+      "display_name": "Format FEN",
+      "summary": "Format an expanded position as canonical six-field FEN.",
+      "aliases": []
+    },
+    "game.chess.moves": {
+      "tool_id": "game.chess.moves",
+      "display_name": "List legal chess moves",
+      "summary": "Read the legal UCI moves and check, checkmate or stalemate flags for a supplied position.",
+      "aliases": []
+    },
+    "game.chess.apply": {
+      "tool_id": "game.chess.apply",
+      "display_name": "Apply chess moves",
+      "summary": "Apply supplied UCI moves and inspect the resulting position and replies.",
+      "aliases": []
+    },
+    "game.chess.pgn.parse": {
+      "tool_id": "game.chess.pgn.parse",
+      "display_name": "Parse PGN",
+      "summary": "Read game tags, comments and variations with byte offsets and optional legal replay.",
+      "aliases": []
+    },
+    "game.chess.pgn.format": {
+      "tool_id": "game.chess.pgn.format",
+      "display_name": "Format PGN",
+      "summary": "Serialize the supported ordered game records, notation and variations.",
+      "aliases": []
+    },
+    "game.latin.validate": {
+      "tool_id": "game.latin.validate",
+      "display_name": "Validate a Latin square",
+      "summary": "Check visible grid values and find row and column conflicts.",
+      "aliases": []
+    },
+    "game.sudoku.validate": {
+      "tool_id": "game.sudoku.validate",
+      "display_name": "Validate Sudoku",
+      "summary": "Check rows, columns and an explicit or standard Sudoku partition.",
+      "aliases": []
+    },
+    "game.nonogram.line": {
+      "tool_id": "game.nonogram.line",
+      "display_name": "Solve a nonogram line",
+      "summary": "Count exact line completions and identify forced cells from the supplied clues.",
+      "aliases": []
+    },
+    "game.cards.shuffle": {
+      "tool_id": "game.cards.shuffle",
+      "display_name": "Shuffle a deck",
+      "summary": "Apply a permutation, perfect Faro shuffle or bounded shuffle from explicit words.",
       "aliases": []
     }
   }

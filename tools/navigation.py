@@ -14,6 +14,7 @@ CATEGORIES = {
     "encoding": "Encoding",
     "esolang": "Brainfuck",
     "file": "Files and archives",
+    "games": "Games and puzzles",
     "graph": "Graphs",
     "hashing": "Hashes and checksums",
     "image": "Images",
