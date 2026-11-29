@@ -3793,6 +3793,31 @@
       "display_name": "Shuffle a deck",
       "summary": "Apply a permutation, perfect Faro shuffle or bounded shuffle from explicit words.",
       "aliases": []
+    },
+    "encoding.representation.bytes_to_bytes": {
+      "display_name": "Pass exact bytes through",
+      "summary": "Preserve raw bytes and report their length.",
+      "aliases": []
+    },
+    "encoding.representation.bytes_to_text": {
+      "display_name": "Render a byte representation",
+      "summary": "Render exact bytes in an explicitly selected format.",
+      "aliases": []
+    },
+    "encoding.representation.text_to_bytes": {
+      "display_name": "Decode a byte representation",
+      "summary": "Decode one selected representation to exact bytes.",
+      "aliases": []
+    },
+    "encoding.representation.text_to_text": {
+      "display_name": "Convert text representations",
+      "summary": "Convert from one explicit text format to another through exact bytes.",
+      "aliases": []
+    },
+    "text.charset.transcode": {
+      "display_name": "Transcode text bytes",
+      "summary": "Preserve characters while changing the explicitly selected charset.",
+      "aliases": []
     }
   },
   "operations": {
@@ -9293,6 +9318,36 @@
       "tool_id": "game.cards.shuffle",
       "display_name": "Shuffle a deck",
       "summary": "Apply a permutation, perfect Faro shuffle or bounded shuffle from explicit words.",
+      "aliases": []
+    },
+    "encoding.representation.bytes_to_bytes": {
+      "tool_id": "encoding.representation.bytes_to_bytes",
+      "display_name": "Pass exact bytes through",
+      "summary": "Preserve raw bytes and report their length.",
+      "aliases": []
+    },
+    "encoding.representation.bytes_to_text": {
+      "tool_id": "encoding.representation.bytes_to_text",
+      "display_name": "Render a byte representation",
+      "summary": "Render exact bytes in an explicitly selected format.",
+      "aliases": []
+    },
+    "encoding.representation.text_to_bytes": {
+      "tool_id": "encoding.representation.text_to_bytes",
+      "display_name": "Decode a byte representation",
+      "summary": "Decode one selected representation to exact bytes.",
+      "aliases": []
+    },
+    "encoding.representation.text_to_text": {
+      "tool_id": "encoding.representation.text_to_text",
+      "display_name": "Convert text representations",
+      "summary": "Convert from one explicit text format to another through exact bytes.",
+      "aliases": []
+    },
+    "text.charset.transcode": {
+      "tool_id": "text.charset.transcode",
+      "display_name": "Transcode text bytes",
+      "summary": "Preserve characters while changing the explicitly selected charset.",
       "aliases": []
     }
   }
