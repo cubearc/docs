@@ -3498,6 +3498,116 @@
       "display_name": "Encode a MIDI variable-length quantity",
       "summary": "Encode an exact unsigned 28-bit integer using shortest-form MIDI VLQ bytes.",
       "aliases": []
+    },
+    "encoding.code_page.encode": {
+      "display_name": "Encode an IBM code page",
+      "summary": "Encode exact Unicode scalars in an explicit CP437 or CP037 code page.",
+      "aliases": []
+    },
+    "encoding.code_page.decode": {
+      "display_name": "Decode an IBM code page",
+      "summary": "Decode the selected OEM or EBCDIC code page while preserving control scalars.",
+      "aliases": []
+    },
+    "encoding.retro_text.encode": {
+      "display_name": "Encode historical text",
+      "summary": "Encode an explicit historical text subset or validated lossless tokens.",
+      "aliases": []
+    },
+    "encoding.retro_text.decode": {
+      "display_name": "Decode historical text",
+      "summary": "Decode PETSCII, ATASCII or Apple II monitor bytes with mode and high-bit evidence.",
+      "aliases": []
+    },
+    "symbol.ita2.encode": {
+      "display_name": "Encode ITA2 teleprinter tape",
+      "summary": "Encode international ITA2 text with explicit shift evidence and optional bit packing.",
+      "aliases": []
+    },
+    "symbol.ita2.decode": {
+      "display_name": "Decode ITA2 teleprinter tape",
+      "summary": "Decode international ITA2 code units or packed tape with explicit initial shift.",
+      "aliases": []
+    },
+    "symbol.punch_card.encode": {
+      "display_name": "Encode IBM 029 punch cards",
+      "summary": "Map IBM 029 or numeric Hollerith cards to exact 12-bit masks.",
+      "aliases": []
+    },
+    "symbol.punch_card.decode": {
+      "display_name": "Decode IBM 029 punch cards",
+      "summary": "Validate punched masks and return the canonical card text.",
+      "aliases": []
+    },
+    "symbol.keyboard.decode": {
+      "display_name": "Decode PS/2 or HID keyboard codes",
+      "summary": "Decode PS/2 Set 2 transitions or map USB HID 1.7 Keyboard/Keypad usages.",
+      "aliases": []
+    },
+    "binary.instruction.decode": {
+      "display_name": "Disassemble 6502 or 68000 bytes",
+      "summary": "Disassemble documented NMOS 6502 or original MC68000 instructions as inert records.",
+      "aliases": []
+    },
+    "file.load_segments.inspect": {
+      "display_name": "Inspect C64 PRG or Atari XEX segments",
+      "summary": "Inspect C64 PRG or Atari XEX addresses, vector fragments and overlaps.",
+      "aliases": []
+    },
+    "file.atr.inspect": {
+      "display_name": "Inspect an Atari ATR disk",
+      "summary": "Inspect Atari ATR geometry and select an exact one-based logical sector.",
+      "aliases": []
+    },
+    "file.dos_layout.inspect": {
+      "display_name": "Inspect a DOS COM or MZ layout",
+      "summary": "Inspect DOS COM ranges or MZ headers, relocations and secondary PE signatures.",
+      "aliases": []
+    },
+    "file.tos_prg.inspect": {
+      "display_name": "Inspect a GEMDOS program file",
+      "summary": "Inspect Atari GEMDOS executable segments, DRI symbols and relocation offsets.",
+      "aliases": []
+    },
+    "file.atari_st.inspect": {
+      "display_name": "Inspect an Atari ST disk",
+      "summary": "Validate an explicit raw Atari ST disk geometry against its boot sector.",
+      "aliases": []
+    },
+    "file.escp.inspect": {
+      "display_name": "Inspect an Epson ESC/P 2 stream",
+      "summary": "Inspect a bounded 24-pin Epson ESC/P 2 subset with exact command and payload spans.",
+      "aliases": []
+    },
+    "file.fat.inspect": {
+      "display_name": "Inspect a FAT12 or FAT16 volume",
+      "summary": "Inspect FAT12 or FAT16 short entries and extract a selected file at an explicit partition offset.",
+      "aliases": []
+    },
+    "file.d64.inspect": {
+      "display_name": "Inspect a Commodore D64 disk",
+      "summary": "Inspect Commodore 1541 BAM, directory and PRG or SEQ sector chains.",
+      "aliases": []
+    },
+    "file.apple_dos.inspect": {
+      "display_name": "Inspect an Apple DOS 3.3 disk",
+      "summary": "Inspect DOS 3.3 catalog and return selected file sectors in explicit Apple II sector order.",
+      "aliases": []
+    },
+    "file.linked_basic.encode": {
+      "display_name": "Encode a linked BASIC program",
+      "summary": "Encode Commodore BASIC V2 or Applesoft as a linked program at an explicit origin.",
+      "aliases": []
+    },
+    "file.linked_basic.decode": {
+      "display_name": "Decode a linked BASIC program",
+      "summary": "Parse a Commodore BASIC V2 or Applesoft program into exact line records and a listing.",
+      "aliases": []
+    },
+    "file.atari_basic.inspect": {
+      "display_name": "Inspect an Atari BASIC save file",
+      "summary": "Inspect explicit Atari BASIC Revision B or C saved variable and statement tables.",
+      "aliases": []
     }
   },
   "operations": {
@@ -8644,6 +8754,138 @@
       "tool_id": "midi.vlq.encode",
       "display_name": "Encode a MIDI variable-length quantity",
       "summary": "Encode an exact unsigned 28-bit integer using shortest-form MIDI VLQ bytes.",
+      "aliases": []
+    },
+    "encoding.code_page.encode": {
+      "tool_id": "encoding.code_page.encode",
+      "display_name": "Encode an IBM code page",
+      "summary": "Encode exact Unicode scalars in an explicit CP437 or CP037 code page.",
+      "aliases": []
+    },
+    "encoding.code_page.decode": {
+      "tool_id": "encoding.code_page.decode",
+      "display_name": "Decode an IBM code page",
+      "summary": "Decode the selected OEM or EBCDIC code page while preserving control scalars.",
+      "aliases": []
+    },
+    "encoding.retro_text.encode": {
+      "tool_id": "encoding.retro_text.encode",
+      "display_name": "Encode historical text",
+      "summary": "Encode an explicit historical text subset or validated lossless tokens.",
+      "aliases": []
+    },
+    "encoding.retro_text.decode": {
+      "tool_id": "encoding.retro_text.decode",
+      "display_name": "Decode historical text",
+      "summary": "Decode PETSCII, ATASCII or Apple II monitor bytes with mode and high-bit evidence.",
+      "aliases": []
+    },
+    "symbol.ita2.encode": {
+      "tool_id": "symbol.ita2.encode",
+      "display_name": "Encode ITA2 teleprinter tape",
+      "summary": "Encode international ITA2 text with explicit shift evidence and optional bit packing.",
+      "aliases": []
+    },
+    "symbol.ita2.decode": {
+      "tool_id": "symbol.ita2.decode",
+      "display_name": "Decode ITA2 teleprinter tape",
+      "summary": "Decode international ITA2 code units or packed tape with explicit initial shift.",
+      "aliases": []
+    },
+    "symbol.punch_card.encode": {
+      "tool_id": "symbol.punch_card.encode",
+      "display_name": "Encode IBM 029 punch cards",
+      "summary": "Map IBM 029 or numeric Hollerith cards to exact 12-bit masks.",
+      "aliases": []
+    },
+    "symbol.punch_card.decode": {
+      "tool_id": "symbol.punch_card.decode",
+      "display_name": "Decode IBM 029 punch cards",
+      "summary": "Validate punched masks and return the canonical card text.",
+      "aliases": []
+    },
+    "symbol.keyboard.decode": {
+      "tool_id": "symbol.keyboard.decode",
+      "display_name": "Decode PS/2 or HID keyboard codes",
+      "summary": "Decode PS/2 Set 2 transitions or map USB HID 1.7 Keyboard/Keypad usages.",
+      "aliases": []
+    },
+    "binary.instruction.decode": {
+      "tool_id": "binary.instruction.decode",
+      "display_name": "Disassemble 6502 or 68000 bytes",
+      "summary": "Disassemble documented NMOS 6502 or original MC68000 instructions as inert records.",
+      "aliases": []
+    },
+    "file.load_segments.inspect": {
+      "tool_id": "file.load_segments.inspect",
+      "display_name": "Inspect C64 PRG or Atari XEX segments",
+      "summary": "Inspect C64 PRG or Atari XEX addresses, vector fragments and overlaps.",
+      "aliases": []
+    },
+    "file.atr.inspect": {
+      "tool_id": "file.atr.inspect",
+      "display_name": "Inspect an Atari ATR disk",
+      "summary": "Inspect Atari ATR geometry and select an exact one-based logical sector.",
+      "aliases": []
+    },
+    "file.dos_layout.inspect": {
+      "tool_id": "file.dos_layout.inspect",
+      "display_name": "Inspect a DOS COM or MZ layout",
+      "summary": "Inspect DOS COM ranges or MZ headers, relocations and secondary PE signatures.",
+      "aliases": []
+    },
+    "file.tos_prg.inspect": {
+      "tool_id": "file.tos_prg.inspect",
+      "display_name": "Inspect a GEMDOS program file",
+      "summary": "Inspect Atari GEMDOS executable segments, DRI symbols and relocation offsets.",
+      "aliases": []
+    },
+    "file.atari_st.inspect": {
+      "tool_id": "file.atari_st.inspect",
+      "display_name": "Inspect an Atari ST disk",
+      "summary": "Validate an explicit raw Atari ST disk geometry against its boot sector.",
+      "aliases": []
+    },
+    "file.escp.inspect": {
+      "tool_id": "file.escp.inspect",
+      "display_name": "Inspect an Epson ESC/P 2 stream",
+      "summary": "Inspect a bounded 24-pin Epson ESC/P 2 subset with exact command and payload spans.",
+      "aliases": []
+    },
+    "file.fat.inspect": {
+      "tool_id": "file.fat.inspect",
+      "display_name": "Inspect a FAT12 or FAT16 volume",
+      "summary": "Inspect FAT12 or FAT16 short entries and extract a selected file at an explicit partition offset.",
+      "aliases": []
+    },
+    "file.d64.inspect": {
+      "tool_id": "file.d64.inspect",
+      "display_name": "Inspect a Commodore D64 disk",
+      "summary": "Inspect Commodore 1541 BAM, directory and PRG or SEQ sector chains.",
+      "aliases": []
+    },
+    "file.apple_dos.inspect": {
+      "tool_id": "file.apple_dos.inspect",
+      "display_name": "Inspect an Apple DOS 3.3 disk",
+      "summary": "Inspect DOS 3.3 catalog and return selected file sectors in explicit Apple II sector order.",
+      "aliases": []
+    },
+    "file.linked_basic.encode": {
+      "tool_id": "file.linked_basic.encode",
+      "display_name": "Encode a linked BASIC program",
+      "summary": "Encode Commodore BASIC V2 or Applesoft as a linked program at an explicit origin.",
+      "aliases": []
+    },
+    "file.linked_basic.decode": {
+      "tool_id": "file.linked_basic.decode",
+      "display_name": "Decode a linked BASIC program",
+      "summary": "Parse a Commodore BASIC V2 or Applesoft program into exact line records and a listing.",
+      "aliases": []
+    },
+    "file.atari_basic.inspect": {
+      "tool_id": "file.atari_basic.inspect",
+      "display_name": "Inspect an Atari BASIC save file",
+      "summary": "Inspect explicit Atari BASIC Revision B or C saved variable and statement tables.",
       "aliases": []
     }
   }
